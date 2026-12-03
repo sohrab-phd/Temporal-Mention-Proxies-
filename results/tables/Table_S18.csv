@@ -1,0 +1,10 @@
+Paired effect,Estimate,95% CI,Holm 22
+Original Qwen BAEA - relevance,-0.937,"[-3.241, 1.360]",1.000000
+Historical Phi no CT - BAEA,5.053,"[2.662, 7.472]",0.001000
+Phi fixed CT removal,3.806,"[1.254, 6.375]",0.056249
+Phi known mean - real CT,4.003,"[1.678, 6.357]",0.012240
+"Phi temporal category, CT off",2.288,"[1.340, 3.284]",0.000220
+Phi CT x category,-2.429,"[-3.445, -1.460]",0.000220
+"Phi normalization, CT on",1.248,"[0.145, 2.390]",0.362276
+Phi visible - original,0.193,"[-0.228, 0.639]",1.000000
+Qwen visible - original,-0.058,"[-0.544, 0.413]",1.000000

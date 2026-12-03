@@ -1,0 +1,158 @@
+[
+  {
+    "table": "1",
+    "caption": "Table 1. Controlled low-budget F1 contrasts on TempRAGEval, averaged over K=1,3,5. Phi adjusted p-values use the original seven-test family; Qwen intervals are exploratory and come from fresh controlled inference. Effects and pointwise intervals are percentage points. The linked normalization rows are algebraic sign reversals, not independent corroboration.",
+    "export": "results/tables/Table_1.csv",
+    "coverage": "Phi original-family effects, intervals and adjusted tests replayed; Qwen condition-specific pointwise intervals retained as source results"
+  },
+  {
+    "table": "2",
+    "caption": "Table 2. TempReason L2 mean token F1 (%) averaged over K=1,3,5, with 500 questions from 500 subjects. Paired gains and pointwise subject-bootstrap intervals are percentage points. Phi is primary and Qwen secondary; no p-value family was specified.",
+    "export": "results/tables/Table_2.csv",
+    "coverage": "External means and paired subject-bootstrap intervals replayed"
+  },
+  {
+    "table": "S1",
+    "caption": "Table S1. Original Qwen token F1 (%), 1,000 questions per cell.",
+    "export": "results/tables/Table_S1.csv",
+    "coverage": "All displayed F1 condition means reconstructed from numeric score matrices"
+  },
+  {
+    "table": "S2",
+    "caption": "Table S2. Original three-test family; slope is pp per doubling of K.",
+    "export": "results/tables/Table_S2.csv",
+    "coverage": "All three original tests and intervals replayed"
+  },
+  {
+    "table": "S3",
+    "caption": "Table S3. Phi extension token F1 (%), 1,000 questions per cell.",
+    "export": "results/tables/Table_S3.csv",
+    "coverage": "All displayed F1 means reconstructed"
+  },
+  {
+    "table": "S4",
+    "caption": "Table S4. Complete five-test Phi extension family; E4 compares reader-pipeline effects.",
+    "export": "results/tables/Table_S4.csv",
+    "coverage": "All five original tests and intervals replayed"
+  },
+  {
+    "table": "S5",
+    "caption": "Table S5. Phi constant/permutation controls, token F1 (%); the last row averages within-question outcomes over three seeds.",
+    "export": "results/tables/Table_S5.csv",
+    "coverage": "All displayed targeted-control F1 means reconstructed"
+  },
+  {
+    "table": "S6",
+    "caption": "Table S6. Two-test targeted control family, real CT minus the named condition at low K.",
+    "export": "results/tables/Table_S6.csv",
+    "coverage": "Both original targeted-control tests and intervals replayed"
+  },
+  {
+    "table": "S7",
+    "caption": "Table S7. Exploratory high-minus-low budget modulation, F1 pp and pointwise intervals.",
+    "export": "results/tables/Table_S7.csv",
+    "coverage": "Retained diagnostic results with source analyses/code; not fully recomputed by the portable runner"
+  },
+  {
+    "table": "S8",
+    "caption": "Table S8. Direct paired Phi-minus-Qwen low-budget intervention effects (pp).",
+    "export": "results/tables/Table_S8.csv",
+    "coverage": "All five paired factorial reader intervals replayed"
+  },
+  {
+    "table": "S9",
+    "caption": "Table S9. Exploratory supplementary low-budget contrasts (pp).",
+    "export": "results/tables/Table_S9.csv",
+    "coverage": "Retained diagnostic results with source analyses/code; not fully recomputed by the portable runner"
+  },
+  {
+    "table": "S10",
+    "caption": "Table S10. Existing secondary interaction contrasts (pp); linked rows remain explicit.",
+    "export": "results/tables/Table_S10.csv",
+    "coverage": "Retained diagnostic results with source analyses/code; not fully recomputed by the portable runner"
+  },
+  {
+    "table": "S11",
+    "caption": "Table S11. Feature census; each denominator is 100,000 logical candidate pairs. Normalized-score propagation differs from effective input changes.",
+    "export": "results/tables/Table_S11.csv",
+    "coverage": "Retained diagnostic results with source analyses/code; not fully recomputed by the portable runner"
+  },
+  {
+    "table": "S12",
+    "caption": "Table S12. VVV versus FFF selection transitions among 1,000 questions per budget; mean overlap is set overlap.",
+    "export": "results/tables/Table_S12.csv",
+    "coverage": "Retained diagnostic results with source analyses/code; not fully recomputed by the portable runner"
+  },
+  {
+    "table": "S13",
+    "caption": "Table S13. All frozen low-budget visibility F1 contrasts (pp); fully_visible is primary, all other rows exploratory.",
+    "export": "results/tables/Table_S13.csv",
+    "coverage": "Retained diagnostic results with source analyses/code; not fully recomputed by the portable runner"
+  },
+  {
+    "table": "S14",
+    "caption": "Table S14. VVV-minus-FFF effects by budget (pp), with exploratory pointwise intervals.",
+    "export": "results/tables/Table_S14.csv",
+    "coverage": "Retained diagnostic results with source analyses/code; not fully recomputed by the portable runner"
+  },
+  {
+    "table": "S15",
+    "caption": "Table S15. Secondary fully-visible low-budget effects. Rates are pp and lengths are tokens; reference measures are sentence occurrence.",
+    "export": "results/tables/Table_S15.csv",
+    "coverage": "Retained diagnostic results with source analyses/code; not fully recomputed by the portable runner"
+  },
+  {
+    "table": "S16",
+    "caption": "Table S16. Reversed-minus-original FFF evidence, 1,000 questions/242 provisional groups per row. F1 and EM effects are pp; intervals are pointwise.",
+    "export": "results/tables/Table_S16.csv",
+    "coverage": "Retained diagnostic results with source analyses/code; not fully recomputed by the portable runner"
+  },
+  {
+    "table": "S17",
+    "caption": "Table S17. Deterministic primary temporal surface classes; sources are SituatedQA/TimeQA. Group counts within classes can overlap.",
+    "export": "results/tables/Table_S17.csv",
+    "coverage": "Retained diagnostic results with source analyses/code; not fully recomputed by the portable runner"
+  },
+  {
+    "table": "S18",
+    "caption": "Table S18. Retrospective low-budget F1 sensitivities (pp) with pointwise percentile intervals and the existing 22-scalar raw-sign Holm family.",
+    "export": "results/tables/Table_S18.csv",
+    "coverage": "Original 100000-draw scalar pointwise intervals and 22-case adjustments replayed by --full"
+  },
+  {
+    "table": "S19",
+    "caption": "Table S19. Original Qwen normalized exact match (%).",
+    "export": "results/tables/Table_S19.csv",
+    "coverage": "All displayed EM means reconstructed"
+  },
+  {
+    "table": "S20",
+    "caption": "Table S20. Original Qwen visible reference hit (%); full/visible hit coincides for BAEA and relevance, without proving harmless capping.",
+    "export": "results/tables/Table_S20.csv",
+    "coverage": "Retained diagnostic results with source analyses/code; not fully recomputed by the portable runner"
+  },
+  {
+    "table": "S21",
+    "caption": "Table S21. Exploratory Qwen robustness F1 (%), all seven fixed conditions.",
+    "export": "results/tables/Table_S21.csv",
+    "coverage": "All displayed F1 condition means reconstructed"
+  },
+  {
+    "table": "S22",
+    "caption": "Table S22. F1 (%) on the 244 additional missing-relation rows; every cell includes all rows.",
+    "export": "results/tables/Table_S22.csv",
+    "coverage": "All displayed F1 means reconstructed"
+  },
+  {
+    "table": "S23",
+    "caption": "Table S23. Targeted-condition visible reference hit (%), fixed strings shared across readers; permutation mean averages three outcomes within query.",
+    "export": "results/tables/Table_S23.csv",
+    "coverage": "Retained diagnostic results with source analyses/code; not fully recomputed by the portable runner"
+  },
+  {
+    "table": "S24",
+    "caption": "Table S24. Exploratory author-approved full-passage labels originating in machine judgments and researcher review. T=120K selected memberships per row; D=V+I. Validity=V/D and noise=I/D. UNKNOWN and MISSING are excluded from D and retained in T. All displayed rates are percentages; repeated prefix memberships are not independent annotations.",
+    "export": "results/tables/Table_S24.csv",
+    "coverage": "All method-budget counts and ratios replayed from numeric tensor; private content-to-membership join requires controlled source materials"
+  }
+]

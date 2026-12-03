@@ -1,0 +1,463 @@
+{
+  "inputs": {
+    "outputs\\revision07_1\\analysis\\updated_figure_values.csv": "952331efda2c4d25d497bc7d3b876ec9b1e61e877f27f63de2456147802375fa",
+    "outputs\\revision07_1\\analysis\\paired_estimates.csv": "2751e9cc51dfcf57e3509f0ddaf953b8f6fae34623cb10264ce79fda1d5e2dfa",
+    "outputs\\revision04\\analysis\\pipeline_reference_answer_figure_data.csv": "e618f740f8b8b825ae8147b954ae02c365681c4a9819fd3b67e8370b20d1b392"
+  },
+  "figures": [
+    {
+      "figure": "Figure_1",
+      "new_analysis": false,
+      "formats": [
+        "EPS vector",
+        "TIFF CMYK 1000 dpi",
+        "PNG 400 dpi"
+      ],
+      "files": {
+        "Figure_1.eps": "0ed19c5a285c2f8f0b6f61c23b0ec400a205ddfcbdf0125c0a9b84fcdec43b2d",
+        "Figure_1.png": "28e0a9f8361a6c292feae4af775f84822534b3504a2f83e81ab0acb5878d3ed3",
+        "Figure_1.tif": "d5d2b9c2db4e36216883c0aed03c688ae718a3724fa57efca7a089ce4456faaa"
+      }
+    },
+    {
+      "figure": "Figure_S1",
+      "new_analysis": false,
+      "formats": [
+        "EPS vector",
+        "TIFF CMYK 1000 dpi",
+        "PNG 400 dpi"
+      ],
+      "files": {
+        "Figure_S1.eps": "366501984973f21ce3c4f2b36bfed1d919b2178315f2fafdc657a3bbd0ffe515",
+        "Figure_S1.png": "76da37791016d53693ea615911759a387b4a25c288fa6ce285ebb5b0206c7905",
+        "Figure_S1.tif": "8beb07437c1398a0b21241dd9d4724dfa910782a2d16e69e2c92416bebb1074a"
+      }
+    }
+  ],
+  "points": [
+    {
+      "figure": "Figure 1",
+      "reader": "Qwen (exploratory)",
+      "K": 1,
+      "estimate": 5.107757618198796,
+      "lower": 2.5502538269923187,
+      "upper": 7.78277870072505
+    },
+    {
+      "figure": "Figure 1",
+      "reader": "Qwen (exploratory)",
+      "K": 3,
+      "estimate": 2.5771533205356736,
+      "lower": -0.5833504844630967,
+      "upper": 5.719545503753825
+    },
+    {
+      "figure": "Figure 1",
+      "reader": "Qwen (exploratory)",
+      "K": 5,
+      "estimate": 2.9316509420426176,
+      "lower": -0.16605822249781108,
+      "upper": 6.022722256772203
+    },
+    {
+      "figure": "Figure 1",
+      "reader": "Qwen (exploratory)",
+      "K": 10,
+      "estimate": -1.3106683871683873,
+      "lower": -4.202801254814415,
+      "upper": 1.6096804528831148
+    },
+    {
+      "figure": "Figure 1",
+      "reader": "Qwen (exploratory)",
+      "K": 20,
+      "estimate": -1.2265774253960227,
+      "lower": -4.144232631416763,
+      "upper": 1.6604299100325515
+    },
+    {
+      "figure": "Figure 1",
+      "reader": "Phi",
+      "K": 1,
+      "estimate": 6.746960437223594,
+      "lower": 3.9479669843252694,
+      "upper": 9.600260585102218
+    },
+    {
+      "figure": "Figure 1",
+      "reader": "Phi",
+      "K": 3,
+      "estimate": 4.307678196416587,
+      "lower": 0.9390868674378522,
+      "upper": 7.7299673414096
+    },
+    {
+      "figure": "Figure 1",
+      "reader": "Phi",
+      "K": 5,
+      "estimate": 4.105841678960872,
+      "lower": 0.9716707854711409,
+      "upper": 7.366585534929886
+    },
+    {
+      "figure": "Figure 1",
+      "reader": "Phi",
+      "K": 10,
+      "estimate": -0.5514230014836426,
+      "lower": -3.375778150865531,
+      "upper": 2.37308346960503
+    },
+    {
+      "figure": "Figure 1",
+      "reader": "Phi",
+      "K": 20,
+      "estimate": -0.8225034553280817,
+      "lower": -3.306463418860369,
+      "upper": 1.6843035516462046
+    },
+    {
+      "figure": "Figure S1",
+      "category": "No pool reference",
+      "K": 1,
+      "numerator": 264,
+      "denominator": 1000,
+      "estimate": 26.4
+    },
+    {
+      "figure": "Figure S1",
+      "category": "No pool reference",
+      "K": 3,
+      "numerator": 264,
+      "denominator": 1000,
+      "estimate": 26.4
+    },
+    {
+      "figure": "Figure S1",
+      "category": "No pool reference",
+      "K": 5,
+      "numerator": 264,
+      "denominator": 1000,
+      "estimate": 26.4
+    },
+    {
+      "figure": "Figure S1",
+      "category": "No pool reference",
+      "K": 10,
+      "numerator": 264,
+      "denominator": 1000,
+      "estimate": 26.4
+    },
+    {
+      "figure": "Figure S1",
+      "category": "No pool reference",
+      "K": 20,
+      "numerator": 264,
+      "denominator": 1000,
+      "estimate": 26.4
+    },
+    {
+      "figure": "Figure S1",
+      "category": "Pool match not selected",
+      "K": 1,
+      "numerator": 603,
+      "denominator": 1000,
+      "estimate": 60.3
+    },
+    {
+      "figure": "Figure S1",
+      "category": "Pool match not selected",
+      "K": 3,
+      "numerator": 494,
+      "denominator": 1000,
+      "estimate": 49.4
+    },
+    {
+      "figure": "Figure S1",
+      "category": "Pool match not selected",
+      "K": 5,
+      "numerator": 419,
+      "denominator": 1000,
+      "estimate": 41.9
+    },
+    {
+      "figure": "Figure S1",
+      "category": "Pool match not selected",
+      "K": 10,
+      "numerator": 309,
+      "denominator": 1000,
+      "estimate": 30.9
+    },
+    {
+      "figure": "Figure S1",
+      "category": "Pool match not selected",
+      "K": 20,
+      "numerator": 179,
+      "denominator": 1000,
+      "estimate": 17.9
+    },
+    {
+      "figure": "Figure S1",
+      "category": "Full match lost from view",
+      "K": 1,
+      "numerator": 0,
+      "denominator": 1000,
+      "estimate": 0.0
+    },
+    {
+      "figure": "Figure S1",
+      "category": "Full match lost from view",
+      "K": 3,
+      "numerator": 0,
+      "denominator": 1000,
+      "estimate": 0.0
+    },
+    {
+      "figure": "Figure S1",
+      "category": "Full match lost from view",
+      "K": 5,
+      "numerator": 0,
+      "denominator": 1000,
+      "estimate": 0.0
+    },
+    {
+      "figure": "Figure S1",
+      "category": "Full match lost from view",
+      "K": 10,
+      "numerator": 0,
+      "denominator": 1000,
+      "estimate": 0.0
+    },
+    {
+      "figure": "Figure S1",
+      "category": "Full match lost from view",
+      "K": 20,
+      "numerator": 0,
+      "denominator": 1000,
+      "estimate": 0.0
+    },
+    {
+      "figure": "Figure S1",
+      "category": "Visible reference",
+      "K": 1,
+      "numerator": 133,
+      "denominator": 1000,
+      "estimate": 13.3
+    },
+    {
+      "figure": "Figure S1",
+      "category": "Visible reference",
+      "K": 3,
+      "numerator": 242,
+      "denominator": 1000,
+      "estimate": 24.2
+    },
+    {
+      "figure": "Figure S1",
+      "category": "Visible reference",
+      "K": 5,
+      "numerator": 317,
+      "denominator": 1000,
+      "estimate": 31.7
+    },
+    {
+      "figure": "Figure S1",
+      "category": "Visible reference",
+      "K": 10,
+      "numerator": 427,
+      "denominator": 1000,
+      "estimate": 42.7
+    },
+    {
+      "figure": "Figure S1",
+      "category": "Visible reference",
+      "K": 20,
+      "numerator": 557,
+      "denominator": 1000,
+      "estimate": 55.7
+    },
+    {
+      "figure": "Figure S1",
+      "reader": "Phi",
+      "view": "visible_hit",
+      "K": 1,
+      "numerator": 88,
+      "denominator": 133,
+      "estimate": 66.16541353383458
+    },
+    {
+      "figure": "Figure S1",
+      "reader": "Phi",
+      "view": "visible_hit",
+      "K": 3,
+      "numerator": 135,
+      "denominator": 242,
+      "estimate": 55.78512396694215
+    },
+    {
+      "figure": "Figure S1",
+      "reader": "Phi",
+      "view": "visible_hit",
+      "K": 5,
+      "numerator": 158,
+      "denominator": 317,
+      "estimate": 49.8422712933754
+    },
+    {
+      "figure": "Figure S1",
+      "reader": "Phi",
+      "view": "visible_hit",
+      "K": 10,
+      "numerator": 181,
+      "denominator": 427,
+      "estimate": 42.38875878220141
+    },
+    {
+      "figure": "Figure S1",
+      "reader": "Phi",
+      "view": "visible_hit",
+      "K": 20,
+      "numerator": 187,
+      "denominator": 557,
+      "estimate": 33.572710951526034
+    },
+    {
+      "figure": "Figure S1",
+      "reader": "Phi",
+      "view": "no_visible_hit",
+      "K": 1,
+      "numerator": 103,
+      "denominator": 867,
+      "estimate": 11.8800461361015
+    },
+    {
+      "figure": "Figure S1",
+      "reader": "Phi",
+      "view": "no_visible_hit",
+      "K": 3,
+      "numerator": 126,
+      "denominator": 758,
+      "estimate": 16.622691292875988
+    },
+    {
+      "figure": "Figure S1",
+      "reader": "Phi",
+      "view": "no_visible_hit",
+      "K": 5,
+      "numerator": 108,
+      "denominator": 683,
+      "estimate": 15.812591508052709
+    },
+    {
+      "figure": "Figure S1",
+      "reader": "Phi",
+      "view": "no_visible_hit",
+      "K": 10,
+      "numerator": 105,
+      "denominator": 573,
+      "estimate": 18.32460732984293
+    },
+    {
+      "figure": "Figure S1",
+      "reader": "Phi",
+      "view": "no_visible_hit",
+      "K": 20,
+      "numerator": 72,
+      "denominator": 443,
+      "estimate": 16.252821670428894
+    },
+    {
+      "figure": "Figure S1",
+      "reader": "Qwen",
+      "view": "visible_hit",
+      "K": 1,
+      "numerator": 95,
+      "denominator": 133,
+      "estimate": 71.42857142857143
+    },
+    {
+      "figure": "Figure S1",
+      "reader": "Qwen",
+      "view": "visible_hit",
+      "K": 3,
+      "numerator": 137,
+      "denominator": 242,
+      "estimate": 56.611570247933884
+    },
+    {
+      "figure": "Figure S1",
+      "reader": "Qwen",
+      "view": "visible_hit",
+      "K": 5,
+      "numerator": 160,
+      "denominator": 317,
+      "estimate": 50.473186119873816
+    },
+    {
+      "figure": "Figure S1",
+      "reader": "Qwen",
+      "view": "visible_hit",
+      "K": 10,
+      "numerator": 227,
+      "denominator": 427,
+      "estimate": 53.1615925058548
+    },
+    {
+      "figure": "Figure S1",
+      "reader": "Qwen",
+      "view": "visible_hit",
+      "K": 20,
+      "numerator": 262,
+      "denominator": 557,
+      "estimate": 47.03770197486535
+    },
+    {
+      "figure": "Figure S1",
+      "reader": "Qwen",
+      "view": "no_visible_hit",
+      "K": 1,
+      "numerator": 98,
+      "denominator": 867,
+      "estimate": 11.303344867358708
+    },
+    {
+      "figure": "Figure S1",
+      "reader": "Qwen",
+      "view": "no_visible_hit",
+      "K": 3,
+      "numerator": 124,
+      "denominator": 758,
+      "estimate": 16.358839050131927
+    },
+    {
+      "figure": "Figure S1",
+      "reader": "Qwen",
+      "view": "no_visible_hit",
+      "K": 5,
+      "numerator": 123,
+      "denominator": 683,
+      "estimate": 18.00878477306003
+    },
+    {
+      "figure": "Figure S1",
+      "reader": "Qwen",
+      "view": "no_visible_hit",
+      "K": 10,
+      "numerator": 124,
+      "denominator": 573,
+      "estimate": 21.640488656195462
+    },
+    {
+      "figure": "Figure S1",
+      "reader": "Qwen",
+      "view": "no_visible_hit",
+      "K": 20,
+      "numerator": 106,
+      "denominator": 443,
+      "estimate": 23.927765237020317
+    }
+  ],
+  "historical_figure_bytes_changed": false,
+  "candidate_figures_redrawn_from_frozen_values": true,
+  "style_changes": "Arial labels, distinct reader markers/line styles and reference-stage hatching",
+  "new_estimates_or_experiments": false
+}

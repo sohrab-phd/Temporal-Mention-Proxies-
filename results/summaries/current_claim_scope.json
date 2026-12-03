@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-17",
+  "formal_hypotheses": [
+    "H1",
+    "H2"
+  ],
+  "scope": "Answer agreement and component interventions in the specified fixed selector",
+  "original_superiority_hypotheses": "unsupported",
+  "principal_Phi_No_CT": "Positive low-budget answer-agreement effect; direction recurs in the frozen external sample",
+  "fixed_denominator_controls": "Positive Phi temporal-category contribution with CT off and negative CT-by-category interaction",
+  "isolated_CT_removal": "Supported in original seven-test family; borderline multiplier support does not persist in the expanded 22-case sensitivity",
+  "reader_interaction": "Not established",
+  "temporal_audit": "Exploratory full-passage assessment approved for all 933 tasks by one researcher; ten unresolved entries retained",
+  "excluded_conclusions": [
+    "General retrieval superiority",
+    "Independent historical truth",
+    "Reduced hallucination",
+    "Temporal-validity mechanism for No-CT"
+  ],
+  "historical_protocol_note": "The earlier third hypothesis is absent from the current paper. Historical files retain their original fields and status snapshots."
+}

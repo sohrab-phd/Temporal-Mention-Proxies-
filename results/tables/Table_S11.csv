@@ -1,0 +1,13 @@
+Finite candidate census,"Count / 100,000"
+Body capped,8317
+BGE effective input changed,8223
+Normalized R changed,24815
+Normalized R changed with identical input,16723
+CT known unchanged,69646
+CT known value changed,4487
+CT known to unknown,64
+CT unknown to known,0
+CT unknown in both views,25803
+ICS membership changed,789
+ICS lexical changed,316
+ICS temporal changed,496

@@ -1,0 +1,6 @@
+Contrast,"Phi-minus-Qwen low-budget effect (pp), 95% CI"
+CT-by-normalization difference in differences (linked),"-0.597 [-1.714, +0.480]"
+CT-by-temporal-category difference in differences,"-0.715 [-1.841, +0.350]"
+CT removal under fixed denominator,"+0.917 [-1.230, +3.087]"
+"Fixed minus availability normalization, CT on","+0.597 [-0.480, +1.714]"
+"Temporal category on minus off, CT scoring off","+0.460 [-0.542, +1.492]"

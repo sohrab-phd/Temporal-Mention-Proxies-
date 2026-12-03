@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "package_files_verified": 84,
+  "main_score_records": 360440,
+  "families": {
+    "tests_per_grouping": 19,
+    "raw_p_values_exact": true,
+    "maximum_error": 6.661338147750939e-16
+  },
+  "external": {
+    "rows": 9000,
+    "subjects": 500,
+    "maximum_error_pp": 0.0
+  },
+  "temporal": {
+    "approved_tasks": 933,
+    "unresolved": 10,
+    "maximum_error": 0.0
+  },
+  "robustness": {
+    "242": {
+      "scalar_cases": 22,
+      "pointwise_reader_contrasts": 5,
+      "draws": 100000,
+      "maximum_error": 1.7763568394002505e-15,
+      "sign_and_multiplier_p_values_exact": true
+    },
+    "235": {
+      "scalar_cases": 22,
+      "pointwise_reader_contrasts": 5,
+      "draws": 100000,
+      "maximum_error": 2.6645352591003757e-15,
+      "sign_and_multiplier_p_values_exact": true
+    }
+  },
+  "elapsed_seconds": 29.913892000040505,
+  "python": "3.13.3",
+  "numpy": "2.2.5",
+  "scope": "Replay from derived scores and labels; no prediction regeneration, raw-text scoring or independent label validation",
+  "GPU": false
+}

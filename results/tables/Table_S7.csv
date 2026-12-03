@@ -1,0 +1,8 @@
+Contrast,"Phi high-minus-low (pp), 95% CI","Qwen high-minus-low (pp), 95% CI"
+CT-by-normalization difference in differences (linked),"+1.596 [-0.020, +3.195]","+1.433 [-0.183, +3.030]"
+CT-by-temporal-category difference in differences,"+2.384 [+1.147, +3.649]","+2.145 [+0.910, +3.397]"
+Known-mean minus real CT under fixed denominator,"-5.278 [-8.121, -2.487]",Not in Qwen core
+CT removal under fixed denominator,"-4.144 [-7.138, -1.154]","-3.374 [-6.072, -0.696]"
+"Fixed minus availability normalization, CT on","-1.596 [-3.195, +0.020]","-1.433 [-3.030, +0.183]"
+"Temporal category on minus off, CT scoring off","-2.339 [-3.578, -1.116]","-2.161 [-3.372, -0.968]"
+"Missing CT filled with 0.5 minus zero contribution, fixed denominator","+1.099 [-0.564, +2.785]",Not in Qwen core

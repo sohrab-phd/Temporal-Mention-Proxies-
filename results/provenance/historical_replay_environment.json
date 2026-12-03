@@ -1,0 +1,8 @@
+{
+  "verified_python": "3.13.3",
+  "numpy": "2.2.5",
+  "scipy": "1.15.3",
+  "threadpoolctl": "3.6.0",
+  "calculation": "CPU float64 with two BLAS threads",
+  "generation_environment": "See manuscript Supplement S1.2; it is distinct from the CPU reviewer environment"
+}

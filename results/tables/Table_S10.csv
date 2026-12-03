@@ -1,0 +1,5 @@
+Exploratory interaction,"Phi low F1 effect (pp), 95% CI","Qwen low F1 effect (pp), 95% CI"
+CT_by_T_available,"-2.044 [-3.143, -0.983]","-1.318 [-2.347, -0.294]"
+CT_by_T_by_N,"+0.385 [-0.211, +1.008]","+0.397 [-0.337, +1.184]"
+T_by_N_CT_on,"+0.385 [-0.211, +1.008]","+0.397 [-0.337, +1.184]"
+differentiation_by_N,"-1.212 [-2.771, +0.334]",Mean control not in Qwen core

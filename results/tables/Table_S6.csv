@@ -1,0 +1,3 @@
+Test,Estimate,95% CI,Raw p,Holm p,Support
+C1 real minus permuted,+3.504,"[+1.449, +5.655]",0.000800,0.001600,Yes
+C2 real minus constant,-2.792,"[-5.031, -0.564]",0.015898,0.015898,Yes

@@ -1,0 +1,10 @@
+Primary surface class,Queries,Groups,Situated / TimeQA
+after,45,42,34 / 11
+as_of,275,217,163 / 112
+before,83,77,68 / 15
+by_until,53,51,47 / 6
+exact_time,157,116,25 / 132
+interval,346,208,136 / 210
+parser_unavailable,1,1,1 / 0
+since_from,39,34,26 / 13
+unbound_date,1,1,0 / 1

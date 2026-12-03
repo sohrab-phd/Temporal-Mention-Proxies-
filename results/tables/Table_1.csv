@@ -1,0 +1,8 @@
+Contrast; positive direction as named,"Phi F1 effect (pp), 95% CI",Phi Holm p (7),"Qwen F1 effect (pp), 95% CI"
+CT-by-normalization difference in differences (linked),"-1.248 [-2.393, -0.145]",0.0906,"-0.651 [-1.688, +0.425]"
+CT-by-temporal-category difference in differences,"-2.429 [-3.445, -1.433]",0.0007,"-1.714 [-2.687, -0.764]"
+Known-mean minus real CT under fixed denominator,"+4.003 [+1.658, +6.300]",0.0060,Not in Qwen core
+CT removal under fixed denominator,"+3.806 [+1.244, +6.361]",0.0184,"+2.888 [+0.681, +5.114]"
+"Fixed minus availability normalization, CT on","+1.248 [+0.145, +2.393]",0.0906,"+0.651 [-0.425, +1.688]"
+"Temporal category on minus off, CT scoring off","+2.288 [+1.324, +3.292]",0.0007,"+1.828 [+0.912, +2.775]"
+"Missing CT filled with 0.5 minus zero contribution, fixed denominator","-0.911 [-1.760, -0.097]",0.0906,Not in Qwen core
